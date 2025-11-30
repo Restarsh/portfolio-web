@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Restarsh — Portfolio</title>
+    <meta name="description" content="Personal portfolio showcasing projects, skills and contact information">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="#">Restarsh</a>
+            <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+            <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="container">
+                <h1>Hi, I'm Restarsh</h1>
+                <p class="lead">I build accessible, responsive web experiences. I'm a developer focused on clean fullstack works.</p>
+                <p><a class="btn" href="#projects">See my work</a> <a class="btn ghost" href="#contact">Contact me</a></p>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2>About</h2>
+                <p></p>
+                    I build fullstack web applications based on ReactJS, Tailwind CSS and PostGres SQL. 
+                    <!-- Here goes background -->
+                     <!-- What I enjoy working on -->
+                </p>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2>Projects</h2>
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <img src="https://images.unsplash.com/photo-1526378729924-5a0c2c7a5c9b?q=80&w=800&auto=format&fit=crop" alt="Screenshot of Project One">
+                        <div class="project-body">
+                            <h3>Project One</h3>
+                            <p>Short description of the project, the tech used, and the impact.</p>
+                            <p class="project-links"><a href="#" target="_blank" rel="noopener">Live</a> · <a href="#" target="_blank" rel="noopener">Source</a></p>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=800&auto=format&fit=crop" alt="Screenshot of Project Two">
+                        <div class="project-body">
+                            <h3>Project Two</h3>
+                            <p>Short description of the project, the tech used, and the impact.</p>
+                            <p class="project-links"><a href="#" target="_blank" rel="noopener">Live</a> · <a href="#" target="_blank" rel="noopener">Source</a></p>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <img src="https://images.unsplash.com/photo-1506765515384-028b60a970df?q=80&w=800&auto=format&fit=crop" alt="Screenshot of Project Three">
+                        <div class="project-body">
+                            <h3>Project Three</h3>
+                            <p>Short description of the project, the tech used, and the impact.</p>
+                            <p class="project-links"><a href="#" target="_blank" rel="noopener">Live</a> · <a href="#" target="_blank" rel="noopener">Source</a></p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills">
+            <div class="container">
+                <h2>Skills</h2>
+                <ul class="skills-list">
+                    <li>HTML &amp; Semantic Markup</li>
+                    <li>CSS (Flexbox, Grid, Responsive)</li>
+                    <li>JavaScript (ES6+)</li>
+                    <li>Accessibility (a11y)</li>
+                    <li>Tooling: Git, Webpack/Vite</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Contact</h2>
+                <p>If you'd like to work together or want to say hi, drop a message.</p>
+                <form id="contact-form" class="contact-form" novalidate>
+                    <label for="name">Restarsh</label>
+                    <input id="name" name="name" type="text" required>
+
+                    <label for="email">restarsh.ziq@gmail.com
+</label>
+                    <input id="email" name="email" type="email" required>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+
+                    <button type="submit" class="btn">Send message</button>
+                    <p id="form-status" class="form-status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Restarsh — Built with care.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
